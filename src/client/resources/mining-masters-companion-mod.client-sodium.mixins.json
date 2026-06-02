@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "com.github.hannahsludge.mmcm.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"plugin": "com.github.hannahsludge.mmcm.client.SodiumMixinConfigPlugin",
+	"client": [
+		"sodium.SodiumBlockRendererMixin",
+		"sodium.AbstractBlockRenderContextAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

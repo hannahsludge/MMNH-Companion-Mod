@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "mining-masters-companion-mod",
+	"version": "${version}",
+	"name": "Mining Masters New Horizons Companion Mod",
+	"description": "Mining Masters New Horizons general purpose companion mod.",
+	"authors": [
+		"hannahsludge"
+	],
+	"contact": {
+	},
+	"license": "MIT",
+	"icon": "assets/mining-masters-companion-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.github.hannahsludge.mcmm.MiningMastersCompanionMod"
+		],
+		"client": [
+			"com.github.hannahsludge.mmcm.client.MiningMastersCompanionClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "mining-masters-companion-mod.client.mixins.json",
+			"environment": "client"
+		},
+		{
+			"config": "mining-masters-companion-mod.client-sodium.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.2",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
