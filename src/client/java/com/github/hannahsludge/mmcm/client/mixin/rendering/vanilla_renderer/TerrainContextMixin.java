@@ -1,7 +1,6 @@
 package com.github.hannahsludge.mmcm.client.mixin.vanilla_renderer;
 
 
-import com.github.hannahsludge.mcmm.MiningMastersCompanionMod;
 import com.github.hannahsludge.mmcm.client.BlockRemodelZone;
 import com.github.hannahsludge.mmcm.client.MiningMastersCompanionClient;
 import com.github.hannahsludge.mmcm.client.Utils;
@@ -13,10 +12,7 @@ import net.minecraft.client.renderer.block.model.BlockStateModel;
 import net.minecraft.core.BlockPos;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.scores.DisplaySlot;
-import net.minecraft.world.scores.Objective;
 import net.minecraft.world.scores.ScoreHolder;
-import net.minecraft.world.scores.Scoreboard;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
@@ -31,7 +27,6 @@ public class TerrainContextMixin {
     public void ChangeModel(BlockStateModel model, BlockState state, BlockPos pos, CallbackInfo ci) {
         var tabListText = ((TabListAccessor)(Object)Minecraft.getInstance().gui.getTabList()).getHeader();
         for (BlockRemodelZone zone : MiningMastersCompanionClient.remodelZoneList) {
-
             if (!Utils.blockPosIsBetween(pos, zone.getStartPos(), zone.getEndPos())) {
                 continue;
             }

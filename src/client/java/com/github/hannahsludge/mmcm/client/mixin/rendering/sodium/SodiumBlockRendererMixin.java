@@ -1,6 +1,5 @@
 package com.github.hannahsludge.mmcm.client.mixin.sodium;
 
-import com.github.hannahsludge.mcmm.MiningMastersCompanionMod;
 import com.github.hannahsludge.mmcm.client.BlockRemodelZone;
 import com.github.hannahsludge.mmcm.client.MiningMastersCompanionClient;
 import com.github.hannahsludge.mmcm.client.Utils;
@@ -13,7 +12,6 @@ import net.minecraft.client.renderer.block.model.BlockStateModel;
 import net.minecraft.core.BlockPos;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.scores.DisplaySlot;
 import net.minecraft.world.scores.ScoreHolder;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
